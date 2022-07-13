@@ -6,5 +6,5 @@ This is a wiki about this project.
 * first
 * second
 
-* [foo]
+* [[Foo Page|foo]]
 * bar
