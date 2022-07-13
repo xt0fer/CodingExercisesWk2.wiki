@@ -6,5 +6,5 @@ This is a wiki about this project.
 * first
 * second
 
--[] foo
--[] bar
+* [foo]
+* bar
