@@ -7,4 +7,4 @@ This is a wiki about this project.
 * second
 
 * [[Foo Page|foo]]
-* bar
+* [[Bar|bar]]
